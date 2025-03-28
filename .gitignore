@@ -1,12 +1,13 @@
-#Python gitignore
-
+# Python gitignore
 __pycache__/
 *.pyc
 .env
 path/*
 .idea/
 
-#C++ gitignore
+# C++ gitignore
+build/
+cmake-build-debug/
 
 # Prerequisites
 *.d
@@ -40,3 +41,16 @@ path/*
 *.exe
 *.out
 *.app
+
+# IDE-generated files (CLion, etc.)
+.idea/
+*.iml
+*.log
+
+# CMake cache and CMake-specific files
+CMakeCache.txt
+CMakeFiles/
+
+# Other system-specific or temporary files
+*.swp
+*.bak
